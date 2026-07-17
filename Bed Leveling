@@ -1,0 +1,8 @@
+7/17/26
+I printed my calibration cube arlier this morning but now whenever I try to print my first frame for my mini 3 inch FPV drone, the bed leveling is not very accurate which 
+is leading to an improper print. Im trying to find some solutions to this problem...
+
+OK... so it looks like my options are either to get some type of auto leveling snesor like this here "CR Touch Auto Leveling Sensor Kit" which is 40$, 
+or I can try and download some firmware in order to create a manual bed leveling mesh that will fit on my specific glaas bed, so I dont have to 
+buy anything.
+
